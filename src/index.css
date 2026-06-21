@@ -1,0 +1,187 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Poppins', 'Inter', sans-serif;
+    font-weight: 300;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: #1a1a2e;
+    background-color: white;
+  }
+  .dark body {
+    background-color: #0e0a14;
+    color: white;
+  }
+
+  #root {
+    width: 100%;
+    min-height: 100vh;
+  }
+
+  /* Dark mode native form elements */
+  .dark input,
+  .dark textarea,
+  .dark select {
+    color-scheme: dark;
+  }
+
+  select option {
+    background-color: white;
+    color: #1a1a2e;
+  }
+
+  .dark select option {
+    background-color: #0e0a14;
+    color: white;
+  }
+}
+
+@layer components {
+  /* ── Gold gradient text ── */
+  .gold-text {
+    background: linear-gradient(135deg, #b07c28 0%, #f0ca5a 45%, #c9973a 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* ── Display heading (Cormorant Garamond) ── */
+  .display-heading {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 300;
+    letter-spacing: -0.02em;
+    line-height: 1.0;
+  }
+
+  /* ── Luxury card ── */
+  .luxury-card {
+    @apply bg-white dark:bg-white/[0.04] rounded-2xl transition-all duration-500 overflow-hidden;
+    border: 1px solid rgba(201, 151, 58, 0.12);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 4px 24px rgba(0,0,0,0.04);
+  }
+  .luxury-card:hover {
+    box-shadow: 0 4px 40px rgba(0,0,0,0.10);
+    border-color: rgba(201, 151, 58, 0.22);
+  }
+
+  /* ── Buttons ── */
+  .btn-primary {
+    @apply inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full font-medium text-white tracking-wide transition-all duration-300 hover:scale-[1.03] hover:shadow-xl active:scale-[0.98] cursor-pointer;
+    background: linear-gradient(135deg, #b07c28 0%, #ecb830 55%, #c9973a 100%);
+    font-size: 0.875rem;
+    letter-spacing: 0.04em;
+    box-shadow: 0 4px 20px rgba(201,151,58,0.25);
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full font-medium tracking-wide border border-gold-500/50 text-gold-600 dark:text-gold-300 dark:border-gold-400/40 transition-all duration-300 hover:scale-[1.03] hover:bg-gold-50/80 dark:hover:bg-gold-900/15 active:scale-[0.98] cursor-pointer;
+    font-size: 0.875rem;
+    letter-spacing: 0.04em;
+  }
+
+  .btn-ghost-white {
+    @apply inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full font-medium tracking-wide border border-white/25 text-white/85 transition-all duration-300 hover:bg-white/10 hover:border-white/40 hover:text-white active:scale-[0.98] cursor-pointer;
+    font-size: 0.875rem;
+    letter-spacing: 0.04em;
+  }
+
+  /* ── Section labels ── */
+  .section-label {
+    @apply inline-flex items-center gap-3 text-gold-500 dark:text-gold-400;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+  }
+  .section-label::before {
+    content: '';
+    display: block;
+    width: 2rem;
+    height: 1px;
+    background: currentColor;
+    opacity: 0.7;
+  }
+
+  /* ── Section title ── */
+  .section-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 300;
+    letter-spacing: -0.01em;
+    line-height: 1.1;
+    color: #1a1a2e;
+    @apply text-4xl md:text-5xl dark:text-white;
+  }
+
+  /* ── Section subtitle (old name kept for compatibility) ── */
+  .section-subtitle {
+    @apply inline-flex items-center gap-3 text-gold-500 dark:text-gold-400;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+  }
+
+  /* ── Marquee / ticker ── */
+  .marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee 32s linear infinite;
+  }
+  .marquee-track:hover {
+    animation-play-state: paused;
+  }
+}
+
+@layer utilities {
+  .text-shadow-sm {
+    text-shadow: 0 1px 12px rgba(0,0,0,0.25);
+  }
+
+  /* Animation delays for hero entrance */
+  .animate-delay-200 { animation-delay: 200ms; }
+  .animate-delay-300 { animation-delay: 300ms; }
+  .animate-delay-400 { animation-delay: 400ms; }
+  .animate-delay-500 { animation-delay: 500ms; }
+
+  /* Make fade-in/slide-up start from invisible */
+  .animate-fade-in,
+  .animate-slide-up {
+    opacity: 0;
+    animation-fill-mode: forwards;
+  }
+
+  /* Hide scrollbar */
+  .scrollbar-none {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Thin custom scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { @apply bg-gold-400/50 rounded-full; }
+::-webkit-scrollbar-thumb:hover { @apply bg-gold-500/70; }
+
+img { @apply transition-opacity duration-300; }

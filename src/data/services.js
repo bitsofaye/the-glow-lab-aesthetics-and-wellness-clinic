@@ -1,0 +1,103 @@
+export const serviceCategories = [
+  {
+    id: 'facials',
+    name: 'Skin Care & Facials',
+    icon: '✨',
+    description: 'Doctor-curated treatments for clearer, brighter, glowing skin.',
+    services: [
+      { name: 'Diamond Peel (Microdermabrasion)', price: '₱600', description: 'Exfoliating treatment for brighter, smoother skin texture and complexion.' },
+      { name: 'Acne & Acne Marks Treatment', price: '₱999', description: 'Targeted protocol to clear active breakouts and fade post-acne scarring.' },
+      { name: 'Melasma Removal', price: '₱1,500', description: 'Advanced depigmentation treatment for dark spots and uneven skin tone.' },
+      { name: 'RF Microneedling', price: '₱3,500', description: 'Radiofrequency + microneedles for skin tightening and collagen stimulation.' },
+      { name: 'PRP (Platelet-Rich Plasma)', price: '₱4,500', description: 'Harnesses your own plasma to naturally renew and rejuvenate the skin.' },
+      { name: 'Warts Removal', price: '₱300', description: 'Safe, doctor-supervised removal of skin warts and blemishes.' },
+      { name: 'Underarm Treatment', price: '₱499', description: 'Whitening and hair reduction treatment for smooth, even underarms.' },
+    ],
+  },
+  {
+    id: 'iv-drips',
+    name: 'IV Drip Therapy',
+    icon: '💉',
+    description: 'Doctor-administered intravenous infusions for beauty, immunity, and vitality.',
+    services: [
+      { name: 'Gluta Drip', price: '₱1,800', description: 'Pure Glutathione IV infusion for skin whitening and powerful antioxidant benefits.', badge: 'Best Seller' },
+      { name: 'Premium Brightening Drip', price: '₱2,100', description: 'High-dose Glutathione + Vitamin C for radiant, luminous skin.', badge: 'Signature' },
+      { name: 'Immunity Booster Drip', price: '₱2,500', description: 'Vitamin C + Zinc IV infusion to supercharge your immune system.' },
+    ],
+  },
+  {
+    id: 'injectables',
+    name: 'Injectables & Lifts',
+    icon: '💎',
+    description: 'Natural-looking, doctor-administered results for face and body contouring.',
+    services: [
+      { name: 'Botox', price: '₱3,500', description: 'Botulinum toxin injections to smooth wrinkles and refresh your look.' },
+      { name: 'Dermal Fillers', price: '₱8,000', description: 'Hyaluronic acid fillers for volume, contouring, and facial rejuvenation.' },
+      { name: 'Thread Lift', price: '₱12,000', description: 'Non-surgical facelift using dissolvable PDO threads for a natural lifted effect.', badge: 'Premium' },
+      { name: 'Hiko Nose Lift', price: '₱5,000', description: 'Korean thread technique for a sharper, more defined nose bridge.' },
+      { name: 'Liquid Rhino (Non-Surgical Rhinoplasty)', price: '₱4,500', description: 'Filler-based nose augmentation — no surgery, no downtime required.' },
+      { name: 'Profhilo', price: '₱9,500', description: 'Bio-remodelling injectable for deep skin hydration and improved skin laxity.' },
+      { name: 'Eyebag Removal', price: '₱6,500', description: 'Non-surgical filler treatment for under-eye bags and dark circles.' },
+      { name: 'Skin Boosters', price: '₱5,000', description: 'Micro-injections of hyaluronic acid for deep hydration and a dewy glow.' },
+      { name: 'V-Line Jaw Slimming', price: '₱6,000', description: 'Botox-based jaw contouring for a slimmer, more sculpted facial profile.' },
+      { name: 'Hyperhidrosis Treatment', price: '₱8,000', description: 'Botox injections to stop excessive sweating in underarms, palms, or feet.' },
+    ],
+  },
+  {
+    id: 'slimming',
+    name: 'Slimming & Body',
+    icon: '🌸',
+    description: 'Medically-guided body contouring and non-invasive fat-reduction treatments.',
+    services: [
+      { name: 'Ultrasound Cavitation', price: '₱1,500', description: 'Non-invasive fat-cell breakdown using targeted ultrasonic wave technology.' },
+      { name: 'Radiofrequency Body Sculpting', price: '₱2,000', description: 'Skin tightening and cellulite reduction using RF energy.' },
+      { name: 'Lipo Injection', price: '₱1,200', description: 'Lipotropic injections to target and dissolve stubborn fat deposits.' },
+    ],
+  },
+  {
+    id: 'sclerotherapy',
+    name: 'Sclerotherapy',
+    icon: '🩺',
+    description: 'Doctor-performed vein treatments for clearer, more confident skin.',
+    services: [
+      { name: 'Spider Vein Treatment', price: '₱2,500', description: 'Sclerotherapy injection to eliminate superficial spider veins on legs.' },
+      { name: 'Varicose Vein Treatment', price: '₱4,500', description: 'Advanced sclerotherapy for larger, more visible varicose veins.', badge: 'Doctor-Led' },
+      { name: 'Foam Sclerotherapy', price: '₱5,500', description: 'Highly effective foam solution for stubborn and complex veins.' },
+    ],
+  },
+]
+
+export const promos = [
+  {
+    title: 'Gluta Drip',
+    price: '₱1,800',
+    originalPrice: '₱2,500',
+    description: 'Pure Glutathione IV infusion for skin whitening and antioxidant benefits. Our most-requested treatment.',
+    badge: 'Best Seller',
+    color: 'from-gold-50 to-champagne/40 dark:from-gold-900/20 dark:to-transparent',
+  },
+  {
+    title: 'Diamond Peel',
+    price: '₱600',
+    originalPrice: '₱1,000',
+    description: 'Microdermabrasion facial to reveal brighter, smoother skin — perfect for first-time clients.',
+    badge: 'Most Popular',
+    color: 'from-pink-50 to-rose-50 dark:from-pink-900/20 dark:to-transparent',
+  },
+  {
+    title: 'Slimming Session',
+    price: '₱1,500',
+    originalPrice: '₱2,500',
+    description: 'Ultrasound Cavitation body contouring session. Visible results from the very first visit.',
+    badge: 'Limited Slots',
+    color: 'from-purple-50 to-violet-50 dark:from-purple-900/20 dark:to-transparent',
+  },
+  {
+    title: 'Glow Bundle',
+    price: '₱2,500',
+    originalPrice: '₱3,800',
+    description: 'Diamond Peel + Gluta Drip combo for full head-to-toe radiance in one visit.',
+    badge: 'Bundle Deal',
+    color: 'from-amber-50 to-yellow-50 dark:from-amber-900/20 dark:to-transparent',
+  },
+]
